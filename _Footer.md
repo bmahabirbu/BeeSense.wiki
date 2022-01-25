@@ -1,2 +1,1 @@
-Brian , Ivan , Asbel, Pratima 
-*BeeSense tm.
+### Brian , Ivan , Asbel, Pratima.
